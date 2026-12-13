@@ -1,0 +1,5 @@
+import { describe,it,expect } from 'vitest';
+import { provinces,cities,spots } from './places';
+import { readVisits,writeVisits } from '../services/visitStorage';
+import { visitedCityCount,cityProgress } from '../domain/visitSelectors';
+describe('开放城市',()=>{it('18 座新城市均有行政代码、城市与记录入口，旧广西不变',()=>{expect(provinces).toHaveLength(19);expect(cities).toHaveLength(20);expect(spots).toHaveLength(24);expect(new Set(spots.map(s=>s.id)).size).toBe(spots.length);for(const p of provinces){expect(p.adcode).toBeGreaterThan(0);expect(cities.some(c=>c.provinceId===p.id)).toBe(true);}expect(spots.filter(s=>['guilin','nanning'].includes(s.cityId))).toHaveLength(6);});it('新城市记录可持久化，计入城市统计和进度',()=>{let raw:string|null=null;const store={getItem:()=>raw,setItem:(_k:string,v:string)=>{raw=v;}};const visits=Object.fromEntries(spots.filter(s=>s.tag==='城市到访').map(s=>[s.id,{spotId:s.id,visitedAt:'2024-01-01',note:'城市旅行',photoDataUrl:null,updatedAt:new Date().toISOString()}]));writeVisits(visits,store);const result=readVisits(store);expect(result.error).toBe('');expect(visitedCityCount(result.visits)).toBe(18);expect(cityProgress(result.visits,'beijing')).toBe(100);});});
