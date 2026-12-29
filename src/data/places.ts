@@ -67,3 +67,75 @@ spots.push({id:'city-visit-guiyang',cityId:'guiyang',name:'贵阳 · 城市到�
 provinces.push({id:'yunnan',adcode:530000,name:'云南省',description:'从昆明开始，留下你的旅行记忆。'});
 cities.push({id:'kunming',provinceId:'yunnan',name:'昆明',description:'在昆明，记录属于你的旅程。',order:20});
 spots.push({id:'city-visit-kunming',cityId:'kunming',name:'昆明 · 城市到访',description:'记下到访昆明的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'hebei',adcode:130000,name:'河北省',description:'探索河北省的旅行记忆。'});
+cities.push({id:'shijiazhuang',provinceId:'hebei',name:'石家庄',description:'在石家庄，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-shijiazhuang',cityId:'shijiazhuang',name:'石家庄 · 城市到访',description:'记下到访石家庄的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'shanxi',adcode:140000,name:'山西省',description:'探索山西省的旅行记忆。'});
+cities.push({id:'taiyuan',provinceId:'shanxi',name:'太原',description:'在太原，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-taiyuan',cityId:'taiyuan',name:'太原 · 城市到访',description:'记下到访太原的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'neimenggu',adcode:150000,name:'内蒙古',description:'探索内蒙古的旅行记忆。'});
+cities.push({id:'huhehaote',provinceId:'neimenggu',name:'呼和浩特',description:'在呼和浩特，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-huhehaote',cityId:'huhehaote',name:'呼和浩特 · 城市到访',description:'记下到访呼和浩特的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'liaoning',adcode:210000,name:'辽宁省',description:'探索辽宁省的旅行记忆。'});
+cities.push({id:'shenyang',provinceId:'liaoning',name:'沈阳',description:'在沈阳，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-shenyang',cityId:'shenyang',name:'沈阳 · 城市到访',description:'记下到访沈阳的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'jilin',adcode:220000,name:'吉林省',description:'探索吉林省的旅行记忆。'});
+cities.push({id:'changchun',provinceId:'jilin',name:'长春',description:'在长春，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-changchun',cityId:'changchun',name:'长春 · 城市到访',description:'记下到访长春的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'heilongjiang',adcode:230000,name:'黑龙江省',description:'探索黑龙江省的旅行记忆。'});
+cities.push({id:'haerbin',provinceId:'heilongjiang',name:'哈尔滨',description:'在哈尔滨，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-haerbin',cityId:'haerbin',name:'哈尔滨 · 城市到访',description:'记下到访哈尔滨的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'xizang',adcode:540000,name:'西藏',description:'探索西藏的旅行记忆。'});
+cities.push({id:'lasa',provinceId:'xizang',name:'拉萨',description:'在拉萨，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-lasa',cityId:'lasa',name:'拉萨 · 城市到访',description:'记下到访拉萨的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'shaanxi',adcode:610000,name:'陕西省',description:'探索陕西省的旅行记忆。'});
+cities.push({id:'xian',provinceId:'shaanxi',name:'西安',description:'在西安，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-xian',cityId:'xian',name:'西安 · 城市到访',description:'记下到访西安的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'gansu',adcode:620000,name:'甘肃省',description:'探索甘肃省的旅行记忆。'});
+cities.push({id:'lanzhou',provinceId:'gansu',name:'兰州',description:'在兰州，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-lanzhou',cityId:'lanzhou',name:'兰州 · 城市到访',description:'记下到访兰州的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'qinghai',adcode:630000,name:'青海省',description:'探索青海省的旅行记忆。'});
+cities.push({id:'xining',provinceId:'qinghai',name:'西宁',description:'在西宁，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-xining',cityId:'xining',name:'西宁 · 城市到访',description:'记下到访西宁的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'ningxia',adcode:640000,name:'宁夏',description:'探索宁夏的旅行记忆。'});
+cities.push({id:'yinchuan',provinceId:'ningxia',name:'银川',description:'在银川，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-yinchuan',cityId:'yinchuan',name:'银川 · 城市到访',description:'记下到访银川的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'xinjiang',adcode:650000,name:'新疆',description:'探索新疆的旅行记忆。'});
+cities.push({id:'wulumuqi',provinceId:'xinjiang',name:'乌鲁木齐',description:'在乌鲁木齐，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-wulumuqi',cityId:'wulumuqi',name:'乌鲁木齐 · 城市到访',description:'记下到访乌鲁木齐的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'taiwan',adcode:710000,name:'台湾省',description:'探索台湾省的旅行记忆。'});
+cities.push({id:'taipei',provinceId:'taiwan',name:'台北',description:'在台北，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-taipei',cityId:'taipei',name:'台北 · 城市到访',description:'记下到访台北的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'xianggang',adcode:810000,name:'香港',description:'探索香港的旅行记忆。'});
+cities.push({id:'hongkong',provinceId:'xianggang',name:'香港',description:'在香港，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-hongkong',cityId:'hongkong',name:'香港 · 城市到访',description:'记下到访香港的日期与回忆。',tag:'城市到访',order:1});
+
+provinces.push({id:'aomen',adcode:820000,name:'澳门',description:'探索澳门的旅行记忆。'});
+cities.push({id:'macau',provinceId:'aomen',name:'澳门',description:'在澳门，记录属于你的旅程。',order:1});
+spots.push({id:'city-visit-macau',cityId:'macau',name:'澳门 · 城市到访',description:'记下到访澳门的日期与回忆。',tag:'城市到访',order:1});
+import prefectures from './prefectures.json';
+
+// 地级数据：modood/Administrative-divisions-of-China，2023 年数据，WTFPL。
+for (const item of prefectures) {
+  const province = provinces.find(p => String(p.adcode).slice(0, 2) === item.provinceCode);
+  if (!province || item.name === '市辖区' || item.name === '县' || item.name === '省直辖县级行政区划' || item.name === '自治区直辖县级行政区划') continue;
+  const short = item.name.replace(/市$/, '');
+  if (cities.some(c => c.provinceId === province.id && (c.name === short || c.name === item.name))) continue;
+  const id = `prefecture-${item.code}`;
+  cities.push({id,provinceId:province.id,name:item.name,description:`记录${item.name}的旅行回忆。`,order:100+Number(item.code)});
+  spots.push({id:`city-visit-${id}`,cityId:id,name:`${item.name} · 城市到访`,description:`记下到访${item.name}的日期与回忆。`,tag:'城市到访',order:1});
+}
